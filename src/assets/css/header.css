@@ -1,0 +1,42 @@
+body{
+    margin: 0;
+    padding: 0;
+}
+.headerContainer{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: gray;
+    padding: 12px;
+    font-size: 18px;
+}
+.link ul{
+    display:flex;
+    gap: 2rem;
+    list-style: none;
+}
+
+.pagenfound{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.college{
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    justify-content: center;
+}
+.college a{
+    text-decoration: none;
+color: black;
+font-size: 20px;
+}
+.active{
+    font-weight:500;
+    color: rgb(0, 0, 0);
+}
+.custom-active{
+color: red;
+}
